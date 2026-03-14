@@ -1,0 +1,29 @@
+.chat-icon{
+position: fixed;
+bottom: 20px;
+right: 20px;
+background: #007bff;
+color: black;
+font-size: 25px;
+padding: 15px;
+border-radius: 50%;
+cursor: pointer;
+}
+
+.chat-window{
+position: fixed;
+bottom: 80px;
+right: 20px;
+width: 300px;
+color: black;
+background: #fff;
+border-radius: 10px;
+box-shadow: 0 0 10px gray;
+padding: 10px;
+}
+
+.chat-messages{
+color: black;
+height: 200px;
+overflow-y: auto;
+}
